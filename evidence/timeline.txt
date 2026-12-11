@@ -1,0 +1,15 @@
+Attack Timeline
+
+1. PowerShell execution detected.
+
+2. User account created:
+   analyst1
+
+3. User added to Administrators group.
+
+4. schtasks.exe executed.
+
+5. Scheduled task "LabTask" created.
+
+Result:
+Persistence mechanism established.
