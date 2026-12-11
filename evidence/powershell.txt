@@ -1,0 +1,11 @@
+Event Source:
+Sysmon Event ID 1
+
+Process:
+powershell.exe
+
+Indicators:
+schtasks.exe
+
+Assessment:
+Suspicious PowerShell execution detected.
