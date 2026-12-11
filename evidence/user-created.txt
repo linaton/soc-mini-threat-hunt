@@ -1,0 +1,8 @@
+Event ID:
+4720
+
+Account Created:
+analyst1
+
+Assessment:
+New local user account created.
