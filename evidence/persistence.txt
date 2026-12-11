@@ -1,0 +1,17 @@
+Persistence Technique:
+Scheduled Task
+
+Evidence Source:
+Sysmon Event ID 1
+
+Process:
+schtasks.exe
+
+Observed Artifact:
+LabTask
+
+Assessment:
+A scheduled task was created and detected through Sysmon process creation logging.
+
+MITRE ATT&CK:
+T1053 - Scheduled Task/Job
