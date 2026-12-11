@@ -1,0 +1,7 @@
+index=* EventCode=1
+Image="*powershell.exe"
+(CommandLine="*-nop*" OR CommandLine="*-w hidden*")
+
+index=* EventCode=4728
+index=* EventCode=4732
+index=* EventCode=4720
