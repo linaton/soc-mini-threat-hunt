@@ -1,0 +1,11 @@
+Event ID:
+4732
+
+Account:
+analyst1
+
+Group:
+Administrators
+
+Assessment:
+User added to privileged group.
